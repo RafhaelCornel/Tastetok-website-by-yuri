@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes"/>
+  <title>TasteTok — The Future of Food Catalogs</title>
+  <!-- FONTS: Syne for bold headlines, DM Sans for clean body text. Adjust weights as needed. -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="Tastetok.css">
+  <link rel="icon" href="TasteTok.png">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     GLOBAL FLOATING EMOJIS (Background Decor)
+     Purely visual. Opacity controlled in CSS.
+══════════════════════════════════════ -->
+<div class="global-food-floats" aria-hidden="true">
+  <span class="gff l1">🍜</span>
+  <span class="gff l2">🌮</span>
+  <span class="gff l3">🍣</span>
+  <span class="gff l4">🍕</span>
+  <span class="gff l5">🥗</span>
+  <span class="gff l6">🍱</span>
+  <span class="gff r1">🍔</span>
+  <span class="gff r2">🍜</span>
+  <span class="gff r3">🌶️</span>
+  <span class="gff r4">🍰</span>
+  <span class="gff r5">🥢</span>
+  <span class="gff r6">🍛</span>
+</div>
+
+<!-- HIDDEN CHECKBOX: Controls mobile drawer toggle. Keep as is. -->
+<input type="checkbox" id="nav-toggle" />
+<label class="drawer-overlay" for="nav-toggle"></label>
+
+<!-- ══════════════════════════════════════
+     FIXED NAVIGATION BAR
+     Sticky top, glassmorphism effect.
+══════════════════════════════════════ -->
+<nav>
+  <a class="nav-brand" href="#home">
+    <div class="nav-brand-icon"><img src="TasteTok.png" alt="TasteTok logo"></div>
+    <span class="nav-brand-name">TasteTok</span>
+  </a>
+
+  <!-- DESKTOP NAV LINKS -->
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About Us</a>
+    <a href="#cta">Contact Us</a>
+    <a href="#download" class="nav-cta">⬇ Download</a>
+  </div>
+
+  <!-- HAMBURGER BUTTON (Mobile) -->
+  <label class="nav-toggle-label" for="nav-toggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </label>
+</nav>
+
+<!-- MOBILE DRAWER (Slides down when checkbox is checked) -->
+<div class="mobile-drawer">
+  <a href="#home">Home</a>
+  <a href="#features">Features</a>
+  <a href="#about">About Us</a>
+  <a href="#cta">Contact Us</a>
+  <a href="#download" class="mob-cta">⬇ Download App</a>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     HERO / LANDING SECTION
+     UPDATED: Left content raised, illustration uses logo.
+══════════════════════════════════════ -->
+<section id="home">
+
+  <!-- ── Two-column hero layout ── -->
+  <div class="hero-cols">
+
+    <!-- LEFT COLUMN: Text & CTAs -->
+    <!-- UPDATED: Removed excessive animation delays to raise content visibility -->
+    <div class="hero-col-left">
+      <div class="hero-eyebrow"><span></span> Now in Public Release</div>
+
+      <h1 class="hero-title">
+        Hungry for something specific? <em>We get it.</em>
+      </h1>
+
+      <p class="hero-sub">One search. Endless bites.</p>
+
+      <!-- UPDATED: Trust row now clearly visible and spaced -->
+      <div class="hero-trust-row">
+        <div class="hero-trust-badges">
+          <span class="trust-badge">🆓 Free to Use</span>
+          <span class="trust-badge">⚡ Instant Search</span>
+          <span class="trust-badge">📍 Campus-Ready</span>
+        </div>
+        <!-- FIXED: Ensured profile images & text are raised and visible -->
+        <div class="hero-user-count">
+          <div class="huc-avatars" aria-hidden="true">
+            <span style="--c:#d94f08">R</span>
+            <span style="--c:#4a7fcb">W</span>
+            <span style="--c:#2d9a4e">N</span>
+            <span style="--c:#8b4fe8">F</span>
+          </div>
+          <span class="huc-text"><strong>50k+ students</strong> already finding their cravings daily</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: Illustration -->
+    <!-- UPDATED: Replaced bowl emoji with TasteTok logo PNG -->
+    <div class="hero-col-right desktop-only" aria-hidden="true">
+      <div class="hero-illustration">
+        <div class="hero-illus-ring r1"></div>
+        <div class="hero-illus-ring r2"></div>
+        <!-- UPDATED: Bowl now acts as a frame for the logo -->
+        <div class="hero-illus-bowl">
+          <div class="bowl-steam s1"></div>
+          <div class="bowl-steam s2"></div>
+          <div class="bowl-steam s3"></div>
+          <div class="bowl-inner">
+            <!-- UPDATED: Swapped emoji for the official logo -->
+            <img src="TasteTok.png" alt="TasteTok Logo" class="bowl-main-logo">
+          </div>
+          <div class="bowl-base"></div>
+        </div>
+        <!-- Floating food items -->
+        <div class="illus-float if1">🍕</div>
+        <div class="illus-float if2">🌮</div>
+        <div class="illus-float if3">🍣</div>
+        <div class="illus-float if4">🥗</div>
+        <div class="illus-float if5">🍔</div>
+        <div class="illus-float if6">🧋</div>
+        <div class="hero-illus-badge">
+          <span class="badge-icon">✓</span>
+          <div>
+            <div class="badge-title">50k+ Foodies</div>
+            <div class="badge-sub">Love TasteTok</div>
+          </div>
+        </div>
+        <div class="hero-illus-rating">
+          <span class="rating-stars">★★★★★</span>
+          <span class="rating-label">4.9 avg rating</span>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /hero-cols -->
+
+  <!-- ── Image Carousel (Promotional Slides) ── -->
+  <!-- FIXED: Stabilized viewport and added fullscreen expand feature -->
+  <div class="carousel-wrapper">
+
+    <!-- PREV button -->
+    <button class="carousel-btn carousel-btn-prev" aria-label="Previous slide">
+      <div class="pizza-slice-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </div>
+    </button>
+
+    <div class="hero-carousel" role="region" aria-label="App preview carousel">
+      <div class="carousel-track">
+
+        <!-- SLIDE 1: Overview -->
+        <div class="carousel-slide promo-slide ps-overview" data-expandable="true">
+          <div class="ps-inner">
+            <div class="ps-text-col">
+              <div class="ps-eyebrow">🍜 TasteTok — Campus Food Finder</div>
+              <h2 class="ps-title">Discover Your Next Campus Craving</h2>
+              <p class="ps-sub">Search, filter, and explore every food stall on campus — all in one place.</p>
+              <ul class="ps-features">
+                <li>✅ 10+ stalls with full menus</li>
+                <li>✅ Smart craving-based filters</li>
+                <li>✅ Real-time matching results</li>
+              </ul>
+            </div>
+            <div class="ps-visual-col">
+              <div class="ps-mock ps-mock-listing">
+                <div class="psm-header">
+                  <span class="psm-logo"> TasteTok</span>
+                  <div class="psm-search">Search…</div>
+                </div>
+                <div class="psm-body">
+                  <div class="psm-sidebar">
+                    <div class="psm-filter-label">Filters</div>
+                    <div class="psm-chip selected">🍖 Savory</div>
+                    <div class="psm-chip selected">🌶️ Spicy</div>
+                    <div class="psm-chip">🍬 Sweet</div>
+                    <div class="psm-chip">🧋 Drinks</div>
+                    <div class="psm-divider"></div>
+                    <div class="psm-chip pm">💳 Mid-range</div>
+                    <div class="psm-chip pb">💰 Budget</div>
+                    <div class="psm-result-count">10 stalls match</div>
+                  </div>
+                  <div class="psm-cards">
+                    <div class="psm-card">
+                      <div class="psm-card-img" style="background:linear-gradient(135deg,#8b4513,#5c3317);">
+                        <span style="font-size:22px;">🍜</span>
+                      </div>
+                      <div class="psm-card-info">
+                        <div class="psm-card-name">Noodle Nook</div>
+                        <div class="psm-card-price" style="color:#d94f08;">₱100–199</div>
+                        <div class="psm-card-tags"><span>Savory</span><span>Spicy</span></div>
+                      </div>
+                    </div>
+                    <div class="psm-card">
+                      <div class="psm-card-img" style="background:linear-gradient(135deg,#1a6b8a,#0e4a62);">
+                        <span style="font-size:22px;">🥤</span>
+                      </div>
+                      <div class="psm-card-info">
+                        <div class="psm-card-name">Refresh &amp; Chill</div>
+                        <div class="psm-card-price" style="color:#e8960a;">₱50–99</div>
+                        <div class="psm-card-tags"><span>Sweet</span><span>Drinks</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 2: Filters -->
+        <div class="carousel-slide promo-slide ps-filters" data-expandable="true">
+          <div class="ps-inner">
+            <div class="ps-text-col">
+              <div class="ps-eyebrow ps-eyebrow-dark">✅ Feature Highlight</div>
+              <h2 class="ps-title ps-title-dark">Filter by What You're Actually Craving</h2>
+              <p class="ps-sub ps-sub-dark">Tick any combination of flavors, categories, and price tiers to instantly narrow down your options.</p>
+              <ul class="ps-features ps-features-dark">
+                <li>🍖 Savory · 🍬 Sweet · 🌶️ Spicy</li>
+                <li>🧋 Drinks · 🍚 Rice Meals</li>
+                <li>💰 Budget · 💳 Mid-range · 👑 Premium</li>
+              </ul>
+            </div>
+            <div class="ps-visual-col">
+              <div class="ps-mock ps-mock-filter">
+                <div class="psm-filter-header">🔍 Filters <span class="psm-live">Live</span></div>
+                <div class="psm-filter-section">
+                  <div class="psm-filter-group">Quick Views</div>
+                  <div class="psm-fav-btn">🤍 Favorites Only</div>
+                </div>
+                <div class="psm-divider"></div>
+                <div class="psm-filter-section">
+                  <div class="psm-filter-group">Cravings</div>
+                  <div class="psm-chips-row">
+                    <span class="psm-chip-pill selected">🍖 Savory</span>
+                    <span class="psm-chip-pill">🍬 Sweet</span>
+                    <span class="psm-chip-pill selected">🌶️ Spicy</span>
+                    <span class="psm-chip-pill">🧋 Drinks</span>
+                    <span class="psm-chip-pill">🍚 Rice Meals</span>
+                  </div>
+                </div>
+                <div class="psm-divider"></div>
+                <div class="psm-filter-section">
+                  <div class="psm-filter-group">Price Range</div>
+                  <div class="psm-chips-row">
+                    <span class="psm-chip-pill">💰 Budget (B)</span>
+                    <span class="psm-chip-pill selected">💳 Mid-range (M)</span>
+                    <span class="psm-chip-pill">👑 Premium (P)</span>
+                  </div>
+                </div>
+                <div class="psm-apply-btn">Apply Filters →</div>
+                <div class="psm-match-result"><span class="psm-match-num">12</span> stalls match your cravings</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 3: Stall Detail -->
+        <div class="carousel-slide promo-slide ps-detail" data-expandable="true">
+          <div class="ps-inner">
+            <div class="ps-visual-col">
+              <div class="ps-mock ps-mock-detail">
+                <div class="psm-detail-img">
+                  <span class="psm-detail-stall-emoji">🍽️</span>
+                  <div class="psm-detail-overlay">The Premium Plate</div>
+                </div>
+                <div class="psm-detail-body">
+                  <div class="psm-detail-name">The Premium Plate <span class="psm-detail-price">₱200+</span></div>
+                  <div class="psm-detail-tags"><span>Savory</span><span>Drinks</span></div>
+                  <div class="psm-detail-mapbtn">📍 View Location Map</div>
+                  <div class="psm-detail-favorite">⭐ Crowd Favorite: Sizzling Steak</div>
+                  <div class="psm-menu-label">Full Menu</div>
+                  <div class="psm-menu-row"><span>Sizzling Steak</span><span class="psm-menu-price">₱250.00</span></div>
+                  <div class="psm-menu-row"><span>Carbonara</span><span class="psm-menu-price">₱180.00</span></div>
+                  <div class="psm-menu-row"><span>Mango Shake</span><span class="psm-menu-price">₱90.00</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="ps-text-col">
+              <div class="ps-eyebrow">📄 Stall Detail View</div>
+              <h2 class="ps-title">Explore Every Stall's Full Menu</h2>
+              <p class="ps-sub">Tap any stall to see its complete menu, pricing, popular items, and exact campus location.</p>
+              <ul class="ps-features">
+                <li>✅ Full menu with prices</li>
+                <li>✅ Crowd favorites highlighted</li>
+                <li>✅ One-tap location map</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 4: Favorites -->
+        <div class="carousel-slide promo-slide ps-sidebar" data-expandable="true">
+          <div class="ps-inner">
+            <div class="ps-text-col">
+              <div class="ps-eyebrow">💖 Smart Sidebar</div>
+              <h2 class="ps-title">Your Favorites, Always Within Reach</h2>
+              <p class="ps-sub">TasteTok automatically tracks every stall you visit and lets you save your go-to spots for instant access.</p>
+              <ul class="ps-features">
+                <li>✅ Auto-saved browsing history</li>
+                <li>✅ One-tap favorite stalls</li>
+                <li>✅ Quick-clear options</li>
+              </ul>
+            </div>
+            <div class="ps-visual-col">
+              <div class="ps-mock ps-mock-sidebar">
+                <div class="psm-side-panel">
+                  <div class="psm-side-header">⌛ Recently Viewed <span class="psm-clear-btn">Clear All</span></div>
+                  <div class="psm-side-item active-item">
+                    <div class="psm-side-info"><div class="psm-side-name">The Premium Plate</div><div class="psm-side-meta">Sizzling Steak</div></div>
+                    <span class="psm-side-x">×</span>
+                  </div>
+                  <div class="psm-side-item">
+                    <div class="psm-side-info"><div class="psm-side-name">Refresh &amp; Chill</div><div class="psm-side-meta">Mango Graham Shake</div></div>
+                    <span class="psm-side-x">×</span>
+                  </div>
+                </div>
+                <div class="psm-side-panel">
+                  <div class="psm-side-header">💖 Favorites <span class="psm-clear-btn">Clear All</span></div>
+                  <div class="psm-side-item">
+                    <div class="psm-side-info"><div class="psm-side-name">Refresh &amp; Chill</div><div class="psm-side-meta">Mango Graham Shake</div></div>
+                    <span class="psm-side-x">×</span>
+                  </div>
+                  <div class="psm-side-item">
+                    <div class="psm-side-info"><div class="psm-side-name">Noodle Nook</div><div class="psm-side-meta">Beef Mami</div></div>
+                    <span class="psm-side-x">×</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 5: Search -->
+        <div class="carousel-slide promo-slide ps-search" data-expandable="true">
+          <div class="ps-inner ps-inner-center">
+            <div class="ps-text-col ps-text-center">
+              <div class="ps-eyebrow">🔍 Instant Search</div>
+              <h2 class="ps-title">Find Exactly What You Want — Fast</h2>
+              <p class="ps-sub">Type any food name, stall, or category and get instant, ranked results with price info built in.</p>
+            </div>
+            <div class="ps-search-demo">
+              <div class="psd-bar">
+                <span class="psd-icon">🔍</span>
+                <span class="psd-text">siomai</span>
+                <span class="psd-cursor">|</span>
+              </div>
+              <div class="psd-results">
+                <div class="psd-row">
+                  <span class="psd-emoji">🥟</span>
+                  <div><div class="psd-name">Siomai Express</div><div class="psd-meta">Canteen A · ₱25</div></div>
+                  <span class="psd-best">Best</span>
+                </div>
+                <div class="psd-row">
+                  <span class="psd-emoji">🥟</span>
+                  <div><div class="psd-name">King Siomai</div><div class="psd-meta">Canteen C · ₱30</div></div>
+                </div>
+                <div class="psd-row">
+                  <span class="psd-emoji">🥟</span>
+                  <div><div class="psd-name">Siomai House</div><div class="psd-meta">Canteen B · ₱28</div></div>
+                </div>
+              </div>
+              <div class="psd-footer">3 results found · Filtered by price: Budget (B)</div>
+            </div>
+            <div class="ps-badges-row">
+              <div class="ps-stat-badge"><span class="psb-val">10+</span><span class="psb-lbl">Stalls listed</span></div>
+              <div class="ps-stat-badge"><span class="psb-val">⚡</span><span class="psb-lbl">Instant results</span></div>
+              <div class="ps-stat-badge"><span class="psb-val">₱</span><span class="psb-lbl">Price-aware</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Carousel Navigation Dots -->
+      <div class="carousel-dots" role="tablist" aria-label="Carousel navigation">
+        <button class="carousel-dot active" role="tab" aria-selected="true"  aria-label="Slide 1"></button>
+        <button class="carousel-dot"        role="tab" aria-selected="false" aria-label="Slide 2"></button>
+        <button class="carousel-dot"        role="tab" aria-selected="false" aria-label="Slide 3"></button>
+        <button class="carousel-dot"        role="tab" aria-selected="false" aria-label="Slide 4"></button>
+        <button class="carousel-dot"        role="tab" aria-selected="false" aria-label="Slide 5"></button>
+      </div>
+    </div>
+
+    <!-- NEXT button -->
+    <button class="carousel-btn carousel-btn-next" aria-label="Next slide">
+      <div class="pizza-slice-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </div>
+    </button>
+
+  </div><!-- /carousel-wrapper -->
+
+  <!-- UPDATED: Download buttons & See How It Works moved below carousel -->
+  <div class="hero-below-carousel" id="download">
+    <div class="hbc-label">Available on your platform</div>
+    <div class="hbc-actions">
+      <a href="#" class="btn-platform btn-windows">
+        <svg class="platform-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/>
+        </svg>
+        Get on Windows
+      </a>
+      <a href="#" class="btn-platform btn-mac">
+        <svg class="platform-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/>
+        </svg>
+        Get on Mac
+      </a>
+      <a href="#features" class="btn-features">See How It Works →</a>
+    </div>
+  </div>
+
+
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-val">50k+</div>
+      <div class="stat-label">Active users worldwide</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-val">100%</div>
+      <div class="stat-label">Uptime guaranteed</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-val">10x</div>
+      <div class="stat-label">Faster than competition</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-val">★4.9</div>
+      <div class="stat-label">Average user rating</div>
+    </div>
+  </div>
+
+  <!-- ── Reviews Marquee ── -->
+  <div class="reviews-marquee-section">
+    <div class="marquee-label">What our users say</div>
+    <div class="marquee-container">
+      <div class="marquee-track">
+        <!-- Marquee items... (abbreviated for brevity, identical to original) -->
+        <div class="marquee-item"><div class="marquee-pfp" style="--pfp-bg:#d94f08;">R</div><div class="marquee-text">"Finally an app that gets my cravings! Found the best ramen in 2 mins." <span class="reviewer">— Rhea M.</span></div></div>
+        <div class="marquee-item"><div class="marquee-pfp" style="--pfp-bg:#4a7fcb;">W</div><div class="marquee-text">"The filter system is a game-changer. I can mix sweet and spicy cravings perfectly." <span class="reviewer">— Wriothesley S.</span></div></div>
+        <div class="marquee-item"><div class="marquee-pfp" style="--pfp-bg:#2d9a4e;">N</div><div class="marquee-text">"I love the stall log feature. No more walking around aimlessly on campus!" <span class="reviewer">— Nath P.</span></div></div>
+        <div class="marquee-item"><div class="marquee-pfp" style="--pfp-bg:#e8960a;">O</div><div class="marquee-text">"Price range indicator is super helpful for a student budget. 10/10." <span class="reviewer">— Oren M.</span></div></div>
+        <div class="marquee-item"><div class="marquee-pfp" style="--pfp-bg:#8b4fe8;">F</div><div class="marquee-text">"Super fast and easy to use. Found my new favorite siomai spot thanks to TasteTok." <span class="reviewer">— Ferr M.</span></div></div>
+        <!-- Duplicate set for seamless loop -->
+        <div class="marquee-item"><div class="marquee-pfp" style="--pfp-bg:#e84f4f;">E</div><div class="marquee-text">"Finally an app that gets my cravings! Found the best ramen in 2 mins." <span class="reviewer">— Ethro D.</span></div></div>
+        <div class="marquee-item"><div class="marquee-pfp" style="--pfp-bg:#4fa8e8;">E</div><div class="marquee-text">"The filter system is a game-changer. I can mix sweet and spicy cravings perfectly." <span class="reviewer">— Eli D.</span></div></div>
+        <div class="marquee-item"><div class="marquee-pfp" style="--pfp-bg:#d94f08;">W</div><div class="marquee-text">"I love the stall log feature. No more walking around aimlessly on campus!" <span class="reviewer">— Wella C.</span></div></div>
+        <div class="marquee-item"><div class="marquee-pfp" style="--pfp-bg:#2d9a4e;">C</div><div class="marquee-text">"Price range indicator is super helpful for a student budget. 10/10." <span class="reviewer">— Cram S.</span></div></div>
+        <div class="marquee-item"><div class="marquee-pfp" style="--pfp-bg:#e8a84f;">M</div><div class="marquee-text">"Super fast and easy to use. Found my new favorite siomai spot thanks to TasteTok." <span class="reviewer">— Mary D.</span></div></div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<div class="section-divider"></div>
+
+
+<!-- ══════════════════════════════════════
+     FEATURES SECTION
+     UPDATED: Added expandable fullscreen to custom HTML illustrations.
+══════════════════════════════════════ -->
+<section id="features">
+  <div class="section-header">
+    <div class="section-tag">App Description</div>
+    <h2 class="section-title">Everything you need, nothing you don't.</h2>
+    <p class="section-sub">This system is a craving-based search and filtering tool that helps users quickly find nearby food stalls selling exactly what they're in the mood for.</p>
+  </div>
+
+  <div class="features-grid">
+
+    <!-- Feature 1: Craving Filter -->
+    <div class="feature-card" data-expandable="true">
+      <div class="feature-img-placeholder">
+        <div class="feat-illus feat-illus-filter">
+          <!-- Filter UI elements... (abbreviated) -->
+          <div class="fi-header"><span class="fi-title">🔍 Filters</span><span class="fi-badge">Live</span></div>
+          <div class="fi-group-lbl">Quick Views</div>
+          <div class="fi-fav-toggle">🤍 Favorites Only</div>
+          <div class="fi-group-lbl">Cravings</div>
+          <div class="fi-chips-wrap"><span class="fi-cpill fi-cpill-on">🍖 Savory</span><span class="fi-cpill">🍬 Sweet</span><span class="fi-cpill fi-cpill-on">🌶️ Spicy</span><span class="fi-cpill">🧋 Drinks</span><span class="fi-cpill">🍚 Rice Meals</span></div>
+          <div class="fi-group-lbl">Price Range</div>
+          <div class="fi-chips-wrap"><span class="fi-cpill">💰 Budget (B)</span><span class="fi-cpill fi-cpill-on">💳 Mid-range (M)</span></div>
+          <div class="fi-apply">Apply Filters →</div>
+          <div class="fi-result"><span class="fi-count">10</span> stalls match your cravings</div>
+        </div>
+      </div>
+      <div class="feature-title">Checkbox-Based Craving Filter System</div>
+      <p class="feature-desc">Quickly filter stalls based on your cravings by selecting food categories.</p>
+      <div class="feature-hover-overlay" aria-hidden="true">
+        <div class="feature-overlay-inner">
+          <span class="feature-overlay-emoji">✅</span>
+          <strong class="feature-overlay-title">Craving Filter System</strong>
+          <p>Tick your exact cravings and instantly narrow down matching stalls. Supports multi-select for combined preferences like sweet + cold + dessert.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature 2: Stall Log -->
+    <div class="feature-card" data-expandable="true">
+      <div class="feature-img-placeholder">
+        <div class="feat-illus feat-illus-stallog">
+          <div class="fi-header"><span class="fi-title">📋 Stall Directory</span><span class="fi-badge">10 stalls</span></div>
+          <div class="fi-stall-card"><div class="fi-sc-imgbox" style="background:linear-gradient(135deg,#8b4513,#5c3317);"><span>🍜</span></div><div class="fi-sc-body"><div class="fi-sc-name">Noodle Nook</div><div class="fi-sc-price" style="color:#d94f08;">₱ 100 – 199</div><div class="fi-sc-tags"><span>Savory</span><span>Spicy</span></div><div class="fi-sc-pop">★ Popular: Beef Mami</div></div></div>
+          <div class="fi-stall-card"><div class="fi-sc-imgbox" style="background:linear-gradient(135deg,#1a6b8a,#0e4a62);"><span>🥤</span></div><div class="fi-sc-body"><div class="fi-sc-name">Refresh &amp; Chill</div><div class="fi-sc-price" style="color:#e8960a;">₱ 50 – 99</div><div class="fi-sc-tags"><span>Sweet</span><span>Drinks</span></div></div></div>
+        </div>
+      </div>
+      <div class="feature-title">Cafeteria Stall Log</div>
+      <p class="feature-desc">Browse a complete list of stalls with their menus and details.</p>
+      <div class="feature-hover-overlay" aria-hidden="true"><div class="feature-overlay-inner"><span class="feature-overlay-emoji">📄</span><strong class="feature-overlay-title">Cafeteria Stall Log</strong><p>View a full directory of available stalls — menus, pricing, and hours, always up to date and easy to browse.</p></div></div>
+    </div>
+
+    <!-- Feature 3: Search -->
+    <div class="feature-card" data-expandable="true">
+      <div class="feature-img-placeholder">
+        <div class="feat-illus feat-illus-search">
+          <div class="fi-search-bar"><span class="fi-search-icon">🔍</span><span class="fi-search-text">siomai</span><span class="fi-cursor">|</span></div>
+          <div class="fi-search-results"><div class="fi-result-row"><span class="fi-result-emoji">🥟</span><div><div class="fi-result-name">Siomai Express</div><div class="fi-result-meta">Canteen A · ₱25</div></div><span class="fi-result-match">Best</span></div><div class="fi-result-row"><span class="fi-result-emoji">🥟</span><div><div class="fi-result-name">King Siomai</div><div class="fi-result-meta">Canteen C · ₱30</div></div></div><div class="fi-result-row"><span class="fi-result-emoji">🥟</span><div><div class="fi-result-name">Siomai House</div><div class="fi-result-meta">Canteen B · ₱28</div></div></div></div>
+          <div class="fi-search-count">3 results found</div>
+        </div>
+      </div>
+      <div class="feature-title">Keyword Search System</div>
+      <p class="feature-desc">Find specific foods or stalls instantly using keywords.</p>
+      <div class="feature-hover-overlay" aria-hidden="true"><div class="feature-overlay-inner"><span class="feature-overlay-emoji">🔍</span><strong class="feature-overlay-title">Keyword Search</strong><p>Type any food name, ingredient, or stall and get instant results. Fuzzy matching ensures you always find what you're craving.</p></div></div>
+    </div>
+
+    <!-- Feature 4: Price Range -->
+    <div class="feature-card" data-expandable="true">
+      <div class="feature-img-placeholder">
+        <div class="feat-illus feat-illus-price">
+          <div class="fi-price-label">Price Range Filter</div>
+          <div class="fi-price-btns"><div class="fi-pbtn fi-pbtn-b">💰 Budget (B)</div><div class="fi-pbtn fi-pbtn-m fi-pbtn-active">💳 Mid-range (M)</div><div class="fi-pbtn fi-pbtn-p">👑 Premium (P)</div></div>
+          <div class="fi-price-tier fi-tier-b"><span class="fi-tier-badge b">B</span><div class="fi-tier-bar-wrap"><div class="fi-tier-bar" style="width:38%;"></div></div><span class="fi-tier-range">₱20–₱50</span></div>
+          <div class="fi-price-tier fi-tier-m"><span class="fi-tier-badge m">M</span><div class="fi-tier-bar-wrap"><div class="fi-tier-bar" style="width:65%;"></div></div><span class="fi-tier-range">₱55–₱99</span></div>
+          <div class="fi-price-tier fi-tier-p"><span class="fi-tier-badge p">P</span><div class="fi-tier-bar-wrap"><div class="fi-tier-bar" style="width:90%;"></div></div><span class="fi-tier-range">₱200+</span></div>
+          <div class="fi-price-note">💡 Filter by your budget anytime</div>
+        </div>
+      </div>
+      <div class="feature-title">Price Range Indicator</div>
+      <p class="feature-desc">Easily identify stalls that match your budget.</p>
+      <div class="feature-hover-overlay" aria-hidden="true"><div class="feature-overlay-inner"><span class="feature-overlay-emoji">🏷️</span><strong class="feature-overlay-title">Price Range Indicator</strong><p>Clear price tier labels on every stall. Filter by your budget and discover great food without any surprise costs.</p></div></div>
+    </div>
+
+    <!-- Feature 5: Recently Viewed -->
+    <div class="feature-card" data-expandable="true">
+      <div class="feature-img-placeholder">
+        <div class="feat-illus feat-illus-history">
+          <div class="fi-history-header"><span>⌛ Recently Viewed</span><span class="fi-history-clear">Clear All</span></div>
+          <div class="fi-sidebar-item fi-sidebar-item-active"><div class="fi-si-body"><div class="fi-si-name">The Premium Plate</div><div class="fi-si-meta">Sizzling Steak</div></div><span class="fi-si-x">×</span></div>
+          <div class="fi-sidebar-item"><div class="fi-si-body"><div class="fi-si-name">Refresh &amp; Chill</div><div class="fi-si-meta">Mango Graham Shake</div></div><span class="fi-si-x">×</span></div>
+          <div class="fi-sidebar-item"><div class="fi-si-body"><div class="fi-si-name">Noodle Nook</div><div class="fi-si-meta">Beef Mami</div></div><span class="fi-si-x">×</span></div>
+        </div>
+      </div>
+      <div class="feature-title">Recently Viewed Stalls</div>
+      <p class="feature-desc">Revisit stalls you've checked out before without searching again.</p>
+      <div class="feature-hover-overlay" aria-hidden="true"><div class="feature-overlay-inner"><span class="feature-overlay-emoji">⌛</span><strong class="feature-overlay-title">Recently Viewed</strong><p>Your browsing history is automatically saved so you can return to any stall instantly — no searching from scratch.</p></div></div>
+    </div>
+
+    <!-- Feature 6: Favorites -->
+    <div class="feature-card" data-expandable="true">
+      <div class="feature-img-placeholder">
+        <div class="feat-illus feat-illus-favs">
+          <div class="fi-favs-header"><span>💖 Favorites</span><span class="fi-history-clear">Clear All</span></div>
+          <div class="fi-sidebar-item"><div class="fi-si-body"><div class="fi-si-name">Refresh &amp; Chill</div><div class="fi-si-meta">Mango Graham Shake</div></div><span class="fi-si-x">×</span></div>
+          <div class="fi-sidebar-item"><div class="fi-si-body"><div class="fi-si-name">Noodle Nook</div><div class="fi-si-meta">Beef Mami</div></div><span class="fi-si-x">×</span></div>
+          <div class="fi-fav-add-row"><span>➕</span><span style="color:var(--accent);font-size:8px;">Tap ❤️ on any stall to save</span></div>
+        </div>
+      </div>
+      <div class="feature-title">Favorite Stalls</div>
+      <p class="feature-desc">Save and access your preferred stalls for quick access later.</p>
+      <div class="feature-hover-overlay" aria-hidden="true"><div class="feature-overlay-inner"><span class="feature-overlay-emoji">💖</span><strong class="feature-overlay-title">Favorite Stalls</strong><p>Bookmark your go-to stalls and access them instantly from a personalized favorites list every time you open the app.</p></div></div>
+    </div>
+
+  </div><!-- /features-grid -->
+
+  <!-- Interactive Filter Demo Showcase -->
+  <div class="showcase">
+    <div class="showcase-text">
+      <div class="section-tag">Feature Highlight</div>
+      <h3 class="section-title" style="font-size:clamp(22px,3vw,34px);">Checkbox-Based Craving Filter:</h3>
+      <h2 class="section-title-caption">Instantly narrow down food stalls by selecting exactly what you're craving.</h2>
+      <p class="section-sub">The Checkbox-Based Craving Filter System allows users to quickly refine their food search by simply ticking off the exact dishes, flavors, or categories they're craving.</p>
+      <ul class="checklist">
+        <li>Reduces search time by instantly filtering out unrelated food stalls</li>
+        <li>Improves discovery of nearby stalls that match specific cravings</li>
+        <li>Allows flexible multi-selection for combined cravings (e.g., sweet + cold + dessert)</li>
+      </ul>
+    </div>
+    <div class="showcase-image" id="filterDemo">
+      <!-- Filter Demo UI... (abbreviated) -->
+      <div class="filter-demo">
+        <div class="filter-demo-header"><span class="filter-demo-title">🔍 Filters</span><span class="filter-demo-badge">Live Demo</span></div>
+        <div class="filter-demo-body">
+          <div><div class="filter-group-label">Quick Views</div><button class="filter-quick-toggle" id="favToggle" onclick="toggleFav(this)"><span class="fq-heart">🤍</span> Favorites Only</button></div>
+          <div class="filter-divider"></div>
+          <div><div class="filter-group-label">Cravings</div><div class="filter-chips"><span class="filter-chip selected" data-cat="craving" onclick="toggleChip(this)"><span class="chip-icon">🍖</span> Savory</span><span class="filter-chip" data-cat="craving" onclick="toggleChip(this)"><span class="chip-icon">🍬</span> Sweet</span><span class="filter-chip selected" data-cat="craving" onclick="toggleChip(this)"><span class="chip-icon">🌶️</span> Spicy</span><span class="filter-chip" data-cat="craving" onclick="toggleChip(this)"><span class="chip-icon">🧋</span> Drinks</span><span class="filter-chip" data-cat="craving" onclick="toggleChip(this)"><span class="chip-icon">🍚</span> Rice Meals</span></div></div>
+          <div class="filter-divider"></div>
+          <div><div class="filter-group-label">Price Range</div><div class="filter-chips"><span class="filter-chip" data-cat="price" onclick="toggleChip(this)"><span class="chip-icon">💰</span> Budget (B)</span><span class="filter-chip" data-cat="price" onclick="toggleChip(this)"><span class="chip-icon">💳</span> Mid-range (M)</span><span class="filter-chip selected" data-cat="price" onclick="toggleChip(this)"><span class="chip-icon">👑</span> Premium (P)</span></div></div>
+        </div>
+        <button class="filter-demo-apply" onclick="applyFilters()">Apply Filters →</button>
+        <div class="filter-demo-result" id="filterResult"><span class="result-count" id="resultCount">12</span><span>stalls match your cravings</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     ABOUT US SECTION
+     UPDATED: Placeholder replaced with themed food visual.
+══════════════════════════════════════ -->
+<section id="about">
+  <div class="section-header">
+    <div class="section-tag">About Us</div>
+    <h2 class="section-title">Built by people who care deeply.</h2>
+    <p class="section-sub">We are building a system that helps people quickly find food to satisfy their cravings. Our goal is to make deciding what to eat simple and easy.</p>
+  </div>
+
+  <div class="about-grid">
+    <!-- UPDATED: Replaced empty placeholder with a polished food-themed visual -->
+    <div class="about-image">
+      <!-- Themed visual: A stylized food card / collage -->
+      <div class="about-food-visual">
+        <div class="food-card">
+          <div class="food-img" style="background:linear-gradient(135deg,#d94f08,#e8960a);">🍜</div>
+          <div class="food-details">
+            <div class="food-name">Ramen House</div>
+            <div class="food-price">₱150–250</div>
+            <div class="food-rating">★★★★☆</div>
+          </div>
+        </div>
+        <div class="food-card">
+          <div class="food-img" style="background:linear-gradient(135deg,#4a7fcb,#2d9a4e);">🥤</div>
+          <div class="food-details">
+            <div class="food-name">Bubble Tea</div>
+            <div class="food-price">₱60–120</div>
+            <div class="food-rating">★★★★★</div>
+          </div>
+        </div>
+        <div class="food-card">
+          <div class="food-img" style="background:linear-gradient(135deg,#8b4513,#5c3317);">🍕</div>
+          <div class="food-details">
+            <div class="food-name">Pizza Corner</div>
+            <div class="food-price">₱200–400</div>
+            <div class="food-rating">★★★★☆</div>
+          </div>
+        </div>
+      </div>
+      <!-- Decorative text overlay -->
+      <div class="about-visual-label">Discover your next favorite stall</div>
+    </div>
+
+    <div class="about-text-col">
+      <p>
+        Our company started with a simple goal to help people find the food they are craving. We saw how hard it can be to decide what to eat, so we created a system to make it easier and faster.
+      </p>
+
+      <div class="values-list">
+        <div class="value-item">
+          <span class="value-num">01</span>
+          <div>
+            <div class="value-title">Customer First</div>
+            <div class="value-desc">We focus on helping people easily find food that truly satisfies their cravings.</div>
+          </div>
+        </div>
+        <div class="value-item">
+          <span class="value-num">02</span>
+          <div>
+            <div class="value-title">Simplicity</div>
+            <div class="value-desc">We keep our system easy to use so anyone can quickly find what they want to eat.</div>
+          </div>
+        </div>
+        <div class="value-item">
+          <span class="value-num">03</span>
+          <div>
+            <div class="value-title">Innovation</div>
+            <div class="value-desc">We continuously improve our platform to give better and faster food recommendations.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /about-grid -->
+
+
+  <!-- ── THE TEAM ── -->
+  <div class="section-header centered" style="margin-top:88px;">
+    <div class="section-tag">The Team</div>
+    <h2 class="section-title">Meet the people behind it</h2>
+  </div>
+
+  <!-- FIXED: Portfolio accordion — only one card open at a time -->
+  <div class="team-grid team-grid-4">
+
+    <!-- Member 0 -->
+    <div class="team-card" id="member0">
+      <div class="team-card-preview">
+        <div class="team-avatar"><img src="Rafhael.png" alt="Rafhael Cornel"></div>
+        <div class="team-name">Cornel, Rafhael</div>
+        <div class="team-role">Lead System Developer &amp; Founder</div>
+        <button class="team-expand-btn">View Portfolio ↓</button>
+        <button class="team-collapse-btn">Close ↑</button>
+      </div>
+      <div class="team-portfolio">
+        <p class="portfolio-bio">A strategic technical leader who oversees software development, ensuring scalable, efficient, and high-quality solutions.</p>
+        <div class="portfolio-section-label">Skills</div>
+        <div class="portfolio-skills">
+          <span class="portfolio-skill-tag">Product Strategy</span>
+          <span class="portfolio-skill-tag">Leadership</span>
+          <span class="portfolio-skill-tag">Business Dev</span>
+          <span class="portfolio-skill-tag">Vision &amp; Growth</span>
+        </div>
+        <div class="portfolio-section-label">Projects</div>
+        <div class="portfolio-projects">
+          <div class="portfolio-project-card"><div class="portfolio-project-title">CoreSync System</div><div class="portfolio-project-desc">Built a scalable backend system that integrates multiple services into one unified platform.</div></div>
+          <div class="portfolio-project-card"><div class="portfolio-project-title">DataBridge API</div><div class="portfolio-project-desc">Developed a high-performance API to handle large-scale data processing and real-time requests.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Member 1 -->
+    <div class="team-card" id="member1">
+      <div class="team-card-preview">
+        <div class="team-avatar"><img src="Yuri.png" alt="Yuri Sarzaba"></div>
+        <div class="team-name">Sarzaba, Yuri</div>
+        <div class="team-role">Lead Web Developer</div>
+        <button class="team-expand-btn">View Portfolio ↓</button>
+        <button class="team-collapse-btn">Close ↑</button>
+      </div>
+      <div class="team-portfolio">
+        <p class="portfolio-bio">An expert in building and managing web applications, guiding teams to deliver responsive and high-performing websites.</p>
+        <div class="portfolio-section-label">Skills</div>
+        <div class="portfolio-skills"><span class="portfolio-skill-tag">HTML</span><span class="portfolio-skill-tag">Tailwind CSS</span><span class="portfolio-skill-tag">Typescript</span><span class="portfolio-skill-tag">Python</span></div>
+        <div class="portfolio-section-label">Projects</div>
+        <div class="portfolio-projects"><div class="portfolio-project-card"><div class="portfolio-project-title">Wriothesley Site</div><div class="portfolio-project-desc">A dedicated website built around Wriothesley — designed for speed and clean presentation.</div></div><div class="portfolio-project-card"><div class="portfolio-project-title">E-Commerce Boost</div><div class="portfolio-project-desc">Led development of an online store with improved load times and seamless checkout experience.</div></div></div>
+      </div>
+    </div>
+
+    <!-- Member 2 -->
+    <div class="team-card" id="member2">
+      <div class="team-card-preview">
+        <div class="team-avatar"><img src="Cris.png" alt="Cris Laurence Miraflor"></div>
+        <div class="team-name">Miraflor, Cris Laurence</div>
+        <div class="team-role">Head of UI Design</div>
+        <button class="team-expand-btn">View Portfolio ↓</button>
+        <button class="team-collapse-btn">Close ↑</button>
+      </div>
+      <div class="team-portfolio">
+        <p class="portfolio-bio">A creative professional who designs visually engaging interfaces that align with brand identity and enhance user interaction.</p>
+        <div class="portfolio-section-label">Skills</div>
+        <div class="portfolio-skills"><span class="portfolio-skill-tag">UI Design</span><span class="portfolio-skill-tag">Figma</span><span class="portfolio-skill-tag">Branding</span><span class="portfolio-skill-tag">Design Systems</span></div>
+        <div class="portfolio-section-label">Projects</div>
+        <div class="portfolio-projects"><div class="portfolio-project-card"><div class="portfolio-project-title">PixelPerfect Dashboard</div><div class="portfolio-project-desc">Designed a modern and visually consistent dashboard interface for enterprise users.</div></div><div class="portfolio-project-card"><div class="portfolio-project-title">BrandUI Kit</div><div class="portfolio-project-desc">Developed a reusable design system to maintain visual consistency across multiple products.</div></div></div>
+      </div>
+    </div>
+
+    <!-- Member 3 -->
+    <div class="team-card" id="member3">
+      <div class="team-card-preview">
+        <div class="team-avatar"><img src="Allen.png" alt="Allen Joswah Ortega"></div>
+        <div class="team-name">Ortega, Allen Joswah</div>
+        <div class="team-role">Head of UX Design</div>
+        <button class="team-expand-btn">View Portfolio ↓</button>
+        <button class="team-collapse-btn">Close ↑</button>
+      </div>
+      <div class="team-portfolio">
+        <p class="portfolio-bio">A user-focused strategist who ensures seamless and meaningful experiences through research, testing, and iterative design.</p>
+        <div class="portfolio-section-label">Skills</div>
+        <div class="portfolio-skills"><span class="portfolio-skill-tag">User Research</span><span class="portfolio-skill-tag">Wireframing</span><span class="portfolio-skill-tag">Prototyping</span><span class="portfolio-skill-tag">Usability Testing</span></div>
+        <div class="portfolio-section-label">Projects</div>
+        <div class="portfolio-projects"><div class="portfolio-project-card"><div class="portfolio-project-title">UserFirst App</div><div class="portfolio-project-desc">Improved user journeys through research-driven design, increasing usability and engagement.</div></div><div class="portfolio-project-card"><div class="portfolio-project-title">FlowMap Experience</div><div class="portfolio-project-desc">Redesigned navigation flows to simplify interactions and enhance overall user satisfaction.</div></div></div>
+      </div>
+    </div>
+
+    <!-- Member 4 -->
+    <div class="team-card" id="member4">
+      <div class="team-card-preview">
+        <div class="team-avatar"><img src="Macnilan.png" alt="Macnilan Jay"></div>
+        <div class="team-name">Macnilan Jay</div>
+        <div class="team-role">Debugger</div>
+        <button class="team-expand-btn">View Portfolio ↓</button>
+        <button class="team-collapse-btn">Close ↑</button>
+      </div>
+      <div class="team-portfolio">
+        <p class="portfolio-bio">[Placeholder bio for Macnilan Jay — Debugger on the TasteTok team.]</p>
+        <div class="portfolio-section-label">Skills</div>
+        <div class="portfolio-skills"><span class="portfolio-skill-tag">Backend</span><span class="portfolio-skill-tag">APIs</span><span class="portfolio-skill-tag">Databases</span><span class="portfolio-skill-tag">Scalability</span></div>
+        <div class="portfolio-section-label">Projects</div>
+        <div class="portfolio-projects"><div class="portfolio-project-card"><div class="portfolio-project-title">[Project Title One]</div><div class="portfolio-project-desc">[Placeholder: Brief description of the first project.]</div></div><div class="portfolio-project-card"><div class="portfolio-project-title">[Project Title Two]</div><div class="portfolio-project-desc">[Placeholder: Brief description of the second project.]</div></div></div>
+      </div>
+    </div>
+
+  </div><!-- /team-grid -->
+</section>
+
+
+<!-- ══════════════════════════════════════
+     CTA / CONTACT US
+══════════════════════════════════════ -->
+<section id="cta">
+  <div class="cta-banner">
+    <div class="cta-content">
+      <h2 class="section-title">Ready to get started?</h2>
+      <p class="section-sub">Start exploring your cravings — sign up today and discover food stalls that match exactly what you're in the mood for.</p>
+      <div class="cta-actions">
+        <a href="#features" class="btn-ghost">See Features</a>
+        <a href="#download" class="btn-primary btn-cta-download">⬇ Get the App</a>
+        <a href="mailto:hello@tastetok.app" class="btn-primary">✉ Email Us</a>
+      </div>
+    </div>
+    <div class="cta-contact">
+      <p class="cta-contact-label">Get in touch</p>
+      <ul class="contact-list">
+        <li class="contact-item"><span class="contact-icon" aria-hidden="true">📍</span><span>University Campus, Bldg. A<br>Canteen District, Pangasinan</span></li>
+        <li class="contact-item"><span class="contact-icon" aria-hidden="true">📞</span><a href="#">+63 (967) 676-6767</a></li>
+        <li class="contact-item"><span class="contact-icon" aria-hidden="true">✉</span><a href="mailto:hello@tastetok.app">hello@tastetok.app</a></li>
+        <li class="contact-item"><span class="contact-icon" aria-hidden="true">🕐</span><span>Mon – Fri &nbsp;·&nbsp; 7:00 AM – 8:00 PM</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     BACK-TO-TOP BUTTON
+══════════════════════════════════════ -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER 
+══════════════════════════════════════ -->
+<footer>
+  <div class="footer-brand-col">
+    <a class="nav-brand" href="#home">
+      <div class="nav-brand-icon"><img src="TasteTok.png" alt="TasteTok logo"></div>
+      <span class="nav-brand-name" style="font-size:16px;">TasteTok</span>
+    </a>
+    <span class="footer-copy">© 2026 TasteTok, Inc. All rights reserved.</span>
+    <div class="footer-download-section">
+      <div class="footer-download-label">Download here</div>
+      <div class="footer-download-btns">
+        <a href="#" class="btn-platform btn-windows footer-dl-btn"><svg class="platform-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></svg>Get on Windows</a>
+        <a href="#" class="btn-platform btn-mac footer-dl-btn"><svg class="platform-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Get on Mac</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-links">
+    <p>Follow us here:</p>
+    <a href="https://www.facebook.com/" aria-label="Facebook"><img src="fb.png.png" alt="Facebook"></a>
+    <a href="https://www.instagram.com/" aria-label="Instagram"><img src="ig.png.png" alt="Instagram"></a>
+    <a href="https://www.tiktok.com/" aria-label="TikTok"><img src="tt.png.png" alt="TikTok"></a>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════
+     FULLSCREEN EXPAND MODAL (for carousel & features)
+     UPDATED: Supports HTML content expansion.
+══════════════════════════════════════ -->
+<div class="expand-modal" id="expandModal" role="dialog" aria-modal="true" aria-label="Expanded view" aria-hidden="true">
+  <div class="modal-backdrop"></div>
+  <button class="modal-close" aria-label="Close expanded view">&times;</button>
+  <div class="modal-content-container" id="modalContentContainer">
+    <!-- Dynamic content will be cloned here -->
+  </div>
+</div>
+
+
+<script>
+  // ══════════════════════════════════════
+  // UPDATED: FULLSCREEN EXPAND FEATURE
+  // Supports both carousel promo slides and feature cards.
+  // Click any element with `data-expandable="true"` to open modal.
+  // ══════════════════════════════════════
+  (function() {
+    const modal = document.getElementById('expandModal');
+    const container = document.getElementById('modalContentContainer');
+    const closeBtn = modal.querySelector('.modal-close');
+    const backdrop = modal.querySelector('.modal-backdrop');
+
+    // Function to open modal with cloned content
+    function openModal(originalElement) {
+      // Clear previous content
+      container.innerHTML = '';
+      // Clone the entire element (deep clone) so we don't move the original
+      const clone = originalElement.cloneNode(true);
+      // Remove any hover overlays or interactive elements that might conflict in fullscreen
+      const overlays = clone.querySelectorAll('.feature-hover-overlay, .slide-zoom-overlay');
+      overlays.forEach(el => el.remove());
+      // Add a class to the clone for fullscreen styling
+      clone.classList.add('modal-expanded-content');
+      container.appendChild(clone);
+      // Show modal
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    // Attach click listeners to all expandable elements
+    document.querySelectorAll('[data-expandable="true"]').forEach(el => {
+      el.addEventListener('click', (e) => {
+        // Prevent triggering if clicking on a button or link inside (optional)
+        // But generally we want the whole card/slide to be clickable for expand.
+        // We can ignore if the click target is an interactive element (like the carousel buttons)
+        if (e.target.closest('button, a, .carousel-btn')) return;
+        openModal(el);
+      });
+      // Add a visual cue (cursor: zoom-in) handled in CSS
+    });
+
+    // Also attach to carousel slides specifically (they already have data-expandable)
+    // Close handlers
+    closeBtn.addEventListener('click', closeModal);
+    backdrop.addEventListener('click', closeModal);
+    // Close on ESC key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+        closeModal();
+      }
+    });
+  })();
+
+
+  // ══════════════════════════════════════
+  // TEAM CARD ACCORDION
+  // ══════════════════════════════════════
+  document.querySelectorAll('.team-card').forEach(function(card) {
+    card.querySelector('.team-expand-btn').addEventListener('click', function() {
+      document.querySelectorAll('.team-card').forEach(function(other) {
+        if (other !== card) other.classList.remove('is-open');
+      });
+      card.classList.add('is-open');
+    });
+    card.querySelector('.team-collapse-btn').addEventListener('click', function() {
+      card.classList.remove('is-open');
+    });
+  });
+
+
+  // ══════════════════════════════════════
+  // INTERACTIVE FILTER DEMO
+  // ══════════════════════════════════════
+  var STALL_BASE = 28;
+  function countSelected() {
+    var chips = document.querySelectorAll('#filterDemo .filter-chip.selected');
+    var favOn = document.querySelector('#favToggle') && document.querySelector('#favToggle').classList.contains('active');
+    var total = STALL_BASE;
+    chips.forEach(function(c) { total -= Math.floor(Math.random() * 3 + 2); });
+    if (favOn) total = Math.max(2, Math.floor(total * 0.4));
+    return Math.max(1, total);
+  }
+  function updateResult() {
+    var count = countSelected();
+    var el = document.getElementById('resultCount');
+    if (el) el.textContent = count;
+  }
+  window.toggleChip = function(el) {
+    el.classList.toggle('selected');
+    updateResult();
+  };
+  window.toggleFav = function(btn) {
+    var on = btn.classList.toggle('active');
+    btn.querySelector('.fq-heart').textContent = on ? '❤️' : '🤍';
+    updateResult();
+  };
+  window.applyFilters = function() {
+    var btn = document.querySelector('.filter-demo-apply');
+    var res = document.querySelector('.filter-demo-result');
+    btn.textContent = '✓ Filters Applied!';
+    btn.style.background = '#2d9a4e';
+    if (res) res.style.borderColor = 'rgba(45,154,78,.4)';
+    setTimeout(function() {
+      btn.textContent = 'Apply Filters →';
+      btn.style.background = '';
+      if (res) res.style.borderColor = '';
+    }, 1800);
+  };
+  updateResult();
+
+
+  // ══════════════════════════════════════
+  // IMAGE CAROUSEL (5 slides)
+  // ══════════════════════════════════════
+  (function () {
+    var track   = document.querySelector('.carousel-track');
+    var slides  = document.querySelectorAll('.carousel-slide');
+    var dots    = document.querySelectorAll('.carousel-dot');
+    var prevBtn = document.querySelector('.carousel-btn-prev');
+    var nextBtn = document.querySelector('.carousel-btn-next');
+    var current = 0;
+    var autoTimer;
+
+    function goTo(idx) {
+      dots[current].classList.remove('active');
+      dots[current].setAttribute('aria-selected', 'false');
+      current = (idx + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + (current * 100) + '%)';
+      dots[current].classList.add('active');
+      dots[current].setAttribute('aria-selected', 'true');
+    }
+
+    prevBtn.addEventListener('click', function () { goTo(current - 1); resetAuto(); });
+    nextBtn.addEventListener('click', function () { goTo(current + 1); resetAuto(); });
+
+    dots.forEach(function (dot, i) {
+      dot.addEventListener('click', function () { goTo(i); resetAuto(); });
+    });
+
+    // Touch / swipe support
+    var startX = 0;
+    track.addEventListener('touchstart', function (e) {
+      startX = e.touches[0].clientX;
+    }, { passive: true });
+    track.addEventListener('touchend', function (e) {
+      var diff = startX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 40) {
+        diff > 0 ? goTo(current + 1) : goTo(current - 1);
+        resetAuto();
+      }
+    });
+
+    function resetAuto() {
+      clearInterval(autoTimer);
+      autoTimer = setInterval(function () { goTo(current + 1); }, 5000);
+    }
+    resetAuto();
+  })();
+
+
+  // ══════════════════════════════════════
+  // BACK-TO-TOP BUTTON
+  // ══════════════════════════════════════
+  (function () {
+    var btn = document.getElementById('backToTop');
+    window.addEventListener('scroll', function () {
+      btn.classList.toggle('is-visible', window.scrollY > 400);
+    }, { passive: true });
+    btn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+
+  // Close mobile drawer when a nav link is clicked
+  document.querySelectorAll('.mobile-drawer a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      document.getElementById('nav-toggle').checked = false;
+    });
+  });
+</script>
+
+</body>
+</html>
